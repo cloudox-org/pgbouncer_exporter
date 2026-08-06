@@ -3,7 +3,7 @@
 %global group postgres
 
 Name: pgbouncer_exporter
-Version: 0.12.0
+Version: 0.12.1
 Release: 1%{?dist}
 Summary: Prometheus exporter for PgBouncer.
 License: MIT
@@ -54,5 +54,7 @@ exit 0
 %{_unitdir}/%{name}.service
 
 %changelog
+* Thu Aug 06 2026 Ivan Garcia <igarcia@cloudox.org> - 0.12.1
+- Initial packaging for the 0.12.1 branch
 * Tue Mar 31 2026 Ivan Garcia <igarcia@cloudox.org> - 0.12.0
 - Initial packaging for the 0.12.0 branch
