@@ -4,8 +4,8 @@
 
 Name: pgbouncer_exporter
 Version: 0.12.1
-Release: 1%{?dist}
-Summary: Prometheus exporter for PgBouncer.
+Release: 2%{?dist}
+Summary: Prometheus exporter for PgBouncer metrics
 License: MIT
 URL:     https://github.com/prometheus-community/pgbouncer_exporter
 
@@ -54,7 +54,10 @@ exit 0
 %{_unitdir}/%{name}.service
 
 %changelog
-* Thu Aug 06 2026 Ivan Garcia <igarcia@cloudox.org> - 0.12.1
+* Sat Nov 28 2026 Ivan Garcia <igarcia@cloudox.org> - 0.12.1-2
+- Publish RPMs as GitHub release assets instead of copying them over SSH
+- Fix spec typos and normalize summary/changelog
+* Thu Aug 06 2026 Ivan Garcia <igarcia@cloudox.org> - 0.12.1-1
 - Initial packaging for the 0.12.1 branch
-* Tue Mar 31 2026 Ivan Garcia <igarcia@cloudox.org> - 0.12.0
+* Tue Mar 31 2026 Ivan Garcia <igarcia@cloudox.org> - 0.12.0-1
 - Initial packaging for the 0.12.0 branch
